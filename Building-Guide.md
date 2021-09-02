@@ -53,3 +53,6 @@ $ source venv/bin/activate
 ```
 
 2) Go inside the `.env` file and enter the MQTT settings for the node you made for the raspberry node.
+
+# Next Step
+To run Natural, please look at the [next step](/funktional-stdo/natural-synth/wiki/Running-Guide)
