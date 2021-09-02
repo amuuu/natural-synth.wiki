@@ -3,4 +3,29 @@ After setting up the project, you can easily run the system in these steps:
 ## 0) Broker
 Depends on your broker service, but it's probably always running so you don't need to do anything.
 
-## 1) Server
+## 1) Peripheral Nodes
+Just connect them to a power source and turn them on.
+
+## 2) Server
+
+Just run these commands:
+
+```bash
+$ cd where/server/directory/is
+$ source venv/bin/activate
+(venv)$ export FLASK_APP=src
+(venv)$ export FLASK_DEBUG=1
+(venv)$ flask run
+```
+
+## 3) Raspberry Pi 
+
+Just run these commands:
+
+```bash
+$ cd where/raspberry/directory/is
+$ source venv/bin/activate
+(venv)$ export FLASK_APP=src
+(venv)$ export FLASK_DEBUG=1
+(venv)$ flask run
+```
