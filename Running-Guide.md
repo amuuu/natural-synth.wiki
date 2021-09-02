@@ -30,6 +30,7 @@ $ source venv/bin/activate
 (venv)$ flask run
 ```
 
-If you want to test the Raspberry Pi code in the same computer as server, you need to run this command to run flask:
-
-`flask run --port 5001`.
+If you want to test the Raspberry Pi code in the same computer as server is running on, you need to run this command to start flask:
+```bash
+flask run --port 5001
+```
