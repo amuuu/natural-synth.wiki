@@ -37,7 +37,7 @@ Currently there are only codes available for ESP8266 devices. Wemos D1 chips hav
 The setup of processing node is similar to the server. You need to run these commands:
 
 ```bash
-$ cd where/server/directory/is
+$ cd where/raspberry/directory/is
 $ python3 -m venv venv
 $ source venv/bin/activate
 (venv)$ pip3 install -r requirements.txt
