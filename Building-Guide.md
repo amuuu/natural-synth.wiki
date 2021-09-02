@@ -1,6 +1,11 @@
 Natural is made of multiple parts that are connected remotely via the internet. In order to build natural, you have to build each piece one by one.
 
+## 0) Get the project
+
+Download or clone the project.
+
 ## 1) Broker
+Broker is what connects all of the remote parts of this system. But we don't need to make one ourselves. Many services are already available.
 
 1) Choose a broker service of your preference. We recommend [HiveMQ](https://www.hivemq.com/).
 2) After making an account there, you'll get an address for the broker server.
@@ -8,6 +13,32 @@ Natural is made of multiple parts that are connected remotely via the internet. 
 
 ## 2) Server
 
+The server is built with Flask. The UI is made with bootstrap, jQuery, and AJAX. To get it ready for use, you only need to run these commands:
+
+```bash
+$ cd where/server/directory/is
+$ python3 -m venv venv
+$ source venv/bin/activate
+(venv)$ pip3 install -r requirements.txt
+```
 ## 3) Peripheral Node
 
+Currently there are only codes available for ESP8266 devices. Wemos D1 chips have been tested the most.
+
+0) Get the [Arduino IDE](https://www.arduino.cc/en/software/).
+1) Download board package for ESP8266
+2) Download the packages for `PubSubClient` and `ArduinoJson`
+3) Run the sketch inside the `peripheral-node` folder.
+4) Connect the board to computer. Choose the port in the IDE.
+5) Hit Upload (Ctrl+U)
+
 ## 4) Processing Node
+
+The setup of processing node is similar to the server. You need to run these commands:
+
+```bash
+$ cd where/server/directory/is
+$ python3 -m venv venv
+$ source venv/bin/activate
+(venv)$ pip3 install -r requirements.txt
+```
