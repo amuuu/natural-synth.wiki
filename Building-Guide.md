@@ -13,7 +13,9 @@ Broker is what connects all of the remote parts of this system. But we don't nee
 
 ## 2) Server
 
-The server is built with Flask. The UI is made with bootstrap, jQuery, and AJAX. To get it ready for use, you only need to run these commands:
+The server is built with Flask. The UI is made with bootstrap, jQuery, and AJAX.
+
+1) To get it ready for use, you only run these commands:
 
 ```bash
 $ cd where/server/directory/is
@@ -21,6 +23,9 @@ $ python3 -m venv venv
 $ source venv/bin/activate
 (venv)$ pip3 install -r requirements.txt
 ```
+
+2) Go inside the `.env` file and enter the MQTT settings for the node you made for the server.
+
 ## 3) Peripheral Node
 
 Currently there are only codes available for ESP8266 devices. Wemos D1 chips have been tested the most.
@@ -34,7 +39,9 @@ Currently there are only codes available for ESP8266 devices. Wemos D1 chips hav
 
 ## 4) Processing Node
 
-The setup of processing node is similar to the server. You need to run these commands:
+The setup of processing node is similar to the server.
+
+1) You need to run these commands:
 
 ```bash
 $ cd where/raspberry/directory/is
@@ -42,3 +49,5 @@ $ python3 -m venv venv
 $ source venv/bin/activate
 (venv)$ pip3 install -r requirements.txt
 ```
+
+2) Go inside the `.env` file and enter the MQTT settings for the node you made for the raspberry node.
