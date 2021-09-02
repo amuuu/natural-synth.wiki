@@ -34,8 +34,10 @@ Currently there are only codes available for ESP8266 devices. Wemos D1 chips hav
 1) Download board package for ESP8266
 2) Download the packages for `PubSubClient` and `ArduinoJson`
 3) Run the sketch inside the `peripheral-node` folder.
+4) Modify the beginning lines of code an enter the node settings.
 4) Connect the board to computer. Choose the port in the IDE.
 5) Hit Upload (Ctrl+U)
+6) Repeat the steps 4 and 5 for each peripheral node that you have.
 
 ## 4) Processing Node
 
