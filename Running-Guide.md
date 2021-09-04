@@ -36,6 +36,5 @@ flask run --port 5001
 ```
 
 ### Troubleshoot Raspberry Pi
-In case of getting errors regarding to `numpy`, please check out [this link](https://numpy.org/devdocs/user/troubleshooting-importerror.html) to fix the errors.
-
-In case of getting errors for other packages, try uninstalling and reinstalling them in pip3.
+- In case of getting errors regarding to `numpy`, please check out [this link](https://numpy.org/devdocs/user/troubleshooting-importerror.html) to fix the errors.
+- In case of getting errors for other packages, try uninstalling and reinstalling them in pip3.
