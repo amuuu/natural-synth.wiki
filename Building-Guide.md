@@ -30,14 +30,21 @@ $ source venv/bin/activate
 
 Currently there are only codes available for ESP8266 devices. Wemos D1 chips have been tested the most.
 
-0) Get the [Arduino IDE](https://www.arduino.cc/en/software/).
-1) Download board package for ESP8266
-2) Download the packages for `PubSubClient` and `ArduinoJson`
+0) Get the [Arduino IDE](https://www.arduino.cc/en/software/). 
+1) Download board package for ESP8266. Look at [this link](https://support.arduino.cc/hc/en-us/articles/360016119519-How-to-add-boards-in-the-board-manager) for steps of installing a board package on the IDE.
+2) Download the packages for `PubSubClient` and `ArduinoJson`. Look at [this link](https://www.arduino.cc/en/guide/libraries) for steps of installing library on the IDE.
 3) Run the sketch inside the `peripheral-node` folder.
 4) Modify the beginning lines of code an enter the node settings.
 4) Connect the board to computer. Choose the port in the IDE.
 5) Hit Upload (Ctrl+U)
 6) Repeat the steps 4 and 5 for each peripheral node that you have.
+
+### Troubleshoot Uploading ESP8266
+If you get errors in uploading it's probably because one of these reasons:
+- The needed packages aren't installed properly or some of them are missing. If they're installed, you can try uninstalling the one(s) not working and reinstall other versions of the package.
+- You have chosen the target COM port on your computer wrong. Look at [this link](https://www.arduino.cc/en/Guide/ArduinoUno).
+- The USB cable you're using might not be able to transfer data and is only for charging.
+- Your board might be broken.
 
 ## 4) Processing Node
 
