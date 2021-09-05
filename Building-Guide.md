@@ -39,7 +39,7 @@ Currently there are only codes available for ESP8266 devices. Wemos D1 chips hav
 5) Hit Upload (Ctrl+U)
 6) Repeat the steps 4 and 5 for each peripheral node that you have.
 
-### Troubleshoot Uploading ESP8266
+### Troubleshoot Uploading to ESP8266
 If you get errors in uploading it's probably because one of these reasons:
 - The needed packages aren't installed properly or some of them are missing. If they're installed, you can try uninstalling the one(s) not working and reinstall other versions of the package.
 - You have chosen the target COM port on your computer wrong. Look at [this link](https://www.arduino.cc/en/Guide/ArduinoUno).
