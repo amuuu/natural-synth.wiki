@@ -1,6 +1,5 @@
-~~~~~~~~~~~~~~~~~~~~~~~~
-topic ns/arduino_send
-~~~~~~~~~~~~~~~~~~~~~~~~
+## Topic ns/arduino_send
+
 1) value_share
 ```
 {
@@ -22,9 +21,9 @@ topic ns/arduino_send
 "is_test_mode_active": "false"
 }
 ```
-~~~~~~~~~~~~~~~~~~~~~~~~
-topic ns/arduino_change
-~~~~~~~~~~~~~~~~~~~~~~~~
+
+## Topic ns/arduino_change
+
 1) change_active_self
 ```
 {
@@ -67,9 +66,8 @@ topic ns/arduino_change
 "interval": "0.5"  
 }
 ```
-~~~~~~~~~~~~~~~~~~~~~~~~
-topic ns/raspberry_change
-~~~~~~~~~~~~~~~~~~~~~~~~
+## Topic ns/raspberry_change
+
 1) change_sensor_minmax
 ```
 {
